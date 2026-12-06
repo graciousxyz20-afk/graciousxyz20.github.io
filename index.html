@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Gracious Raj Anthony – Finance &amp; Operations</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#F2F5F9; --surface:#FFFFFF; --ink:#13213C; --muted:#52607A; --rule:#CBD3E1; --accent:#0B6E69; --mark:#F2B632; --on-mark:#13213C;
+  --display:"Bricolage Grotesque","Helvetica Neue",Arial,sans-serif;
+  --body:"Source Serif 4",Georgia,"Times New Roman",serif;
+  box-sizing:border-box; padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){--paper:#0E1729;--surface:#16223B;--ink:#E8EDF6;--muted:#9AA8C2;--rule:#2B3A59;--accent:#4FC3B9;--mark:#F2B632;--on-mark:#13213C;color-scheme:dark}
+}
+:root[data-theme="dark"]{--paper:#0E1729;--surface:#16223B;--ink:#E8EDF6;--muted:#9AA8C2;--rule:#2B3A59;--accent:#4FC3B9;--mark:#F2B632;--on-mark:#13213C;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 1.125rem/1.65 var(--body);-webkit-font-smoothing:antialiased}
+a{color:var(--accent);text-underline-offset:3px}
+a:focus-visible,button:focus-visible{outline:3px solid var(--mark);outline-offset:3px;border-radius:2px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 clamp(1.25rem,5vw,2.5rem)}
+header.top{display:flex;justify-content:space-between;align-items:center;padding:1.25rem 0;font-family:var(--display);font-weight:500;font-size:.95rem}
+header.top nav{display:flex;gap:1.4rem;flex-wrap:wrap}
+header.top a{color:var(--ink);text-decoration:none}
+header.top a:hover{color:var(--accent);text-decoration:underline}
+.hero{padding:clamp(2.5rem,8vw,6rem) 0 clamp(2.5rem,6vw,4.5rem)}
+.hero h1{font:800 clamp(3rem,11vw,7.5rem)/.92 var(--display);letter-spacing:-.035em;margin:0 0 1.75rem}
+.hero h1 span{display:block}
+.hero h1 .hl{display:inline;background:linear-gradient(transparent 62%,var(--mark) 62%,var(--mark) 92%,transparent 92%);padding:0 .08em}
+.lede{max-width:34em;font-size:clamp(1.2rem,2.4vw,1.45rem);line-height:1.5;margin:0 0 2rem}
+.btns{display:flex;gap:.75rem;flex-wrap:wrap}
+.btn{font:600 1rem var(--display);padding:.8rem 1.35rem;border-radius:6px;text-decoration:none;border:2px solid var(--ink);color:var(--ink)}
+.btn.primary{background:var(--ink);color:var(--paper)}
+.btn:hover{background:var(--mark);border-color:var(--mark);color:var(--on-mark)}
+section{padding:clamp(2.5rem,6vw,4.5rem) 0;border-top:2px solid var(--ink)}
+.grid{display:grid;grid-template-columns:minmax(0,220px) minmax(0,1fr);gap:1rem clamp(1.5rem,5vw,4rem)}
+h2{font:700 1.7rem/1.1 var(--display);letter-spacing:-.02em;margin:0}
+.grid>h2{position:sticky;top:1rem;align-self:start}
+p{margin:0 0 1rem;max-width:38em}
+.ledger{list-style:none;margin:0;padding:0}
+.row{display:grid;grid-template-columns:minmax(0,150px) minmax(0,1fr);gap:.5rem 2rem;padding:1.5rem 0;border-bottom:1px solid var(--rule)}
+.row:first-child{padding-top:0}.row:last-child{border-bottom:0;padding-bottom:0}
+.when{font:500 .95rem/1.4 var(--display);color:var(--muted)}
+.row h3{font:700 1.3rem/1.2 var(--display);margin:0 0 .2rem}
+.org{font:500 .98rem var(--display);color:var(--accent);margin:0 0 .75rem}
+.row ul{margin:0;padding-left:1.1rem;max-width:40em}
+.row li{margin-bottom:.4rem}
+.now{display:inline-block;background:var(--mark);color:var(--on-mark);font:700 .8rem var(--display);padding:.1rem .55rem;border-radius:99px;margin-left:.5rem;vertical-align:middle}
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:1.5rem}
+.skills h3{font:700 1.05rem var(--display);margin:0 0 .6rem;padding-bottom:.4rem;border-bottom:2px solid var(--accent)}
+.skills ul{list-style:none;margin:0;padding:0;font-size:1.02rem}
+.skills li{padding:.2rem 0}
+.langs{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:1rem}
+.lang{background:var(--surface);border:1px solid var(--rule);border-left:4px solid var(--accent);padding:.8rem 1rem;border-radius:4px}
+.lang b{display:block;font:700 1.1rem var(--display)}
+.lang span{font-size:.95rem;color:var(--muted)}
+.contact a.big{font:700 clamp(1.4rem,4.5vw,2.6rem)/1.15 var(--display);letter-spacing:-.02em;color:var(--ink);word-break:break-word}
+.contact a.big:hover{color:var(--accent)}
+.contact ul{list-style:none;padding:0;margin:1.5rem 0 0;display:grid;gap:.4rem}
+footer{padding:2rem 0 3rem;color:var(--muted);font:500 .9rem var(--display);border-top:1px solid var(--rule)}
+@media (max-width:720px){
+  .grid{grid-template-columns:1fr}.grid>h2{position:static}
+  .row{grid-template-columns:1fr}
+  header.top{flex-direction:column;align-items:flex-start;gap:.6rem}
+}
+@media (prefers-reduced-motion:no-preference){
+  .hero h1 .hl{background-size:0% 100%;background-repeat:no-repeat;animation:mark .9s .25s ease-out forwards;
+    background-image:linear-gradient(transparent 62%,var(--mark) 62%,var(--mark) 92%,transparent 92%);background-color:transparent}
+  @keyframes mark{to{background-size:100% 100%}}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <strong>Gracious Raj Anthony</strong>
+    <nav aria-label="Sections">
+      <a href="#about">About</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#education">Education</a><a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="hero">
+      <h1><span>Gracious</span><span>Raj <span class="hl">Anthony</span></span></h1>
+      <p class="lede">MBA graduate in Finance and International Business, now training in investment banking operations and aiming for a career in Transfer Agency and Fund Administration.</p>
+      <div class="btns">
+        <a class="btn primary" href="#contact">Get in touch</a>
+        <a class="btn" href="#experience">See my experience</a>
+      </div>
+    </div>
+
+    <section id="about" class="grid">
+      <h2>About me</h2>
+      <div>
+        <p>I’m based in Mumbai and I like work where accuracy matters: checking financial records, verifying documents and data, and answering client questions clearly until they’re resolved.</p>
+        <p>My path runs through customer service, a finance internship handling import and export files, and a year in digital marketing. Today I’m building on it with the Investment Banking Operations programme (CIBOP) at Imarticus Learning.</p>
+        <p>I communicate well in speech and writing, solve problems calmly, and work comfortably in MS Excel and the wider MS Office suite.</p>
+      </div>
+    </section>
+
+    <section id="experience" class="grid">
+      <h2>Experience</h2>
+      <ul class="ledger">
+        <li class="row">
+          <div class="when">Jun 2025 – Jul 2026</div>
+          <div>
+            <h3>Marketing Trainee</h3>
+            <p class="org">Numentica UI, Chennai</p>
+            <ul>
+              <li>Ran the LinkedIn and Instagram content strategy: blogs, newsletters and monthly content calendars.</li>
+              <li>Supported pre-launch marketing and brand promotion for Anyform Autofill AI.</li>
+              <li>Wrote client case studies and marketing content for business development.</li>
+              <li>Generated B2B leads with Wappalyzer, finding companies built on Strapi CMS.</li>
+              <li>Used LinkedIn Recruiter Lite for prospect research and supported outreach campaigns.</li>
+            </ul>
+          </div>
+        </li>
+        <li class="row">
+          <div class="when">May 2024 – Jul 2024</div>
+          <div>
+            <h3>Finance Intern</h3>
+            <p class="org">Tembo Global Industries Ltd., Mumbai</p>
+            <ul>
+              <li>Analysed import and export files for accuracy and compliance.</li>
+              <li>Reviewed petty cash bills for accuracy.</li>
+              <li>Calculated fines for late payments.</li>
+            </ul>
+          </div>
+        </li>
+        <li class="row">
+          <div class="when">Sep 2022 – Aug 2023</div>
+          <div>
+            <h3>Customer Service Associate</h3>
+            <p class="org">First Source Ltd., Mumbai</p>
+            <ul>
+              <li>Reviewed and answered client queries until they were clear and resolved.</li>
+              <li>Helped customers with questions and product choices.</li>
+              <li>Kept product and service knowledge current to give accurate recommendations.</li>
+            </ul>
+          </div>
+        </li>
+      </ul>
+    </section>
+
+    <section id="skills" class="grid">
+      <h2>Skills</h2>
+      <div class="skills">
+        <div><h3>Finance &amp; operations</h3><ul><li>MS Excel</li><li>MS Word</li><li>Financial documentation</li><li>Data verification</li><li>Client management</li></ul></div>
+        <div><h3>Data &amp; tech</h3><ul><li>SQL</li><li>Power BI</li><li>Tableau</li><li>Python</li><li>HTML</li></ul></div>
+        <div><h3>Marketing</h3><ul><li>Content creation</li><li>Digital marketing &amp; social media</li><li>B2B lead generation</li></ul></div>
+        <div><h3>Working style</h3><ul><li>Communication</li><li>Teamwork</li><li>Problem solving</li></ul></div>
+      </div>
+    </section>
+
+    <section id="education" class="grid">
+      <h2>Education &amp; training</h2>
+      <ul class="ledger">
+        <li class="row">
+          <div class="when">Aug 2026 – present</div>
+          <div><h3>Investment Banking CIBOP, Finance <span class="now">In progress</span></h3><p class="org">Imarticus Learning</p></div>
+        </li>
+        <li class="row">
+          <div class="when">Aug 2023 – Jun 2025</div>
+          <div><h3>MBA, Finance &amp; International Business</h3><p class="org">Karunya School of Management, Coimbatore</p></div>
+        </li>
+        <li class="row">
+          <div class="when">Aug 2019 – Jan 2022</div>
+          <div><h3>B.Sc., Information Technology</h3><p class="org">Valia College of Science and Arts, Mumbai</p></div>
+        </li>
+      </ul>
+    </section>
+
+    <section id="languages" class="grid">
+      <h2>Languages</h2>
+      <div class="langs">
+        <div class="lang"><b>Tamil</b><span>First language</span></div>
+        <div class="lang"><b>Hindi</b><span>C1, advanced</span></div>
+        <div class="lang"><b>English</b><span>B2, upper intermediate</span></div>
+        <div class="lang"><b>Marathi</b><span>B2, upper intermediate</span></div>
+        <div class="lang"><b>Malayalam</b><span>A1, beginner</span></div>
+      </div>
+    </section>
+
+    <section id="contact" class="grid contact">
+      <h2>Contact</h2>
+      <div>
+        <p>I’m looking for roles in Transfer Agency and Fund Administration operations. Write to me:</p>
+        <a class="big" href="mailto:graciousxy220@gmail.com">graciousxy220@gmail.com</a>
+        <ul>
+          <li><a href="https://linkedin.com/in/graciousanthony-279748238">LinkedIn profile</a></li>
+          <li><a href="tel:+918976065961">+91 89760 65961</a></li>
+          <li>Mumbai, India 400049</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer>© 2026 Gracious Raj Anthony</footer>
+</div>
+</body>
+</html>
